@@ -43,10 +43,11 @@ Here are some ideas to get you started:
 - [beat beat boom](https://github.com/CoraBlack/light-star-projct)
 
 ### 👔 Organization I lead
-- [Antarctica](https://github.com/AntarcticaCamp) Linux lover community for GPNU students
-- [TGW-Development](https://github.com/TGW-Development) The hub for developers of WWI card game named TGW
-- [code-landscape](https://github.com/code-landscape) A community for coding lovers
-- [gkit-org](https://github.com/gkit-org) Project for a simpile game engine gkit
+- [Antarctica](https://github.com/AntarcticaCamp) --Linux lover community for GPNU students
+- [AIoTLab](https://github.com/ITC-207C-AIoT) --An embedded development Lab in **GPNU Industry Training Centre**
+- [code-landscape](https://github.com/code-landscape) --A community for coding lovers
+- [gkit-org](https://github.com/gkit-org) --Project for a simpile game engine gkit
+- [TGW-Development](https://github.com/TGW-Development) --The hub for developers of WWI card game named TGW
 
 ### 👯 Collaborate with me
 Causing that I am in China and I don't usually use worldwide social media, I don't provide my contact information here.<br>
